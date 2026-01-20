@@ -1,0 +1,28 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+terraform.plan
+terraform.tfvars
+# Sensitive data
+*.pem
+*.key
+*.cert
+*.p12
+*.pfx
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
