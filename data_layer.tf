@@ -32,7 +32,7 @@ resource "random_string" "suffix" {
 
 # إنشاء مخزن سري للباسورد
 resource "aws_secretsmanager_secret" "db_secret" {
-  name        = "${var.project_name}-db-credentials-v7"
+  name        = "${var.project_name}-db-credentials-v8"
   kms_key_id  = aws_kms_key.fintech_kms.arn
 }
 
